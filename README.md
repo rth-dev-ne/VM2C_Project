@@ -1,6 +1,7 @@
 # VM2C Project
 
 Mục tiêu:
+
 - Hoàn thành 4 yêu cầu đầu tiên của đề VM²C.
 
 ## Mục tiêu cá nhân
