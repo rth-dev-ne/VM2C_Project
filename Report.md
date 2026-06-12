@@ -8,13 +8,16 @@
 <div align="left">
 
 # **I/ Dẫn nhập**
-### Trong các hệ thống y tế và kiểm soát dịch bệnh, việc xác định nhanh các cá thể nhiễm bệnh là một bài toán quan trọng. Tuy nhiên, phương pháp xét nghiệm từng cá thể riêng lẻ có thể tiêu tốn nhiều thời gian và chi phí, đặc biệt trong bối cảnh quy mô dân số lớn.
+### Tháng 12 năm 2019, các trường hợp viêm phổi chưa rõ nguyên nhân đầu tiên được ghi nhận tại thành phố Vũ Hán, tỉnh Hồ Bắc, Trung Quốc. Sau đó, tác nhân gây bệnh được xác định là virus SARS-CoV-2, nguyên nhân gây ra bệnh COVID-19 [1]. Trước tốc độ lây lan nhanh chóng của dịch bệnh trên phạm vi toàn cầu, ngày 30 tháng 1 năm 2020, Tổ chức Y tế Thế giới (WHO) đã tuyên bố COVID-19 là Tình trạng Khẩn cấp về Sức khỏe Cộng đồng gây Quan ngại Quốc tế (PHEIC) [2].
 
-### Bài toán xét nghiệm gộp (group testing) là một hướng tiếp cận trong đó nhiều mẫu được gộp lại và xét nghiệm đồng thời, nhằm giảm số lượng xét nghiệm cần thiết nhưng vẫn đảm bảo khả năng phát hiện các trường hợp nhiễm bệnh.
+### Tại Việt Nam, các trường hợp nhiễm COVID-19 đầu tiên được xác nhận trong khoảng thời gian từ ngày 23 đến ngày 29 tháng 1 năm 2020. Số ca mắc sau đó tiếp tục gia tăng, đạt 270 trường hợp sau 100 ngày kể từ thời điểm ghi nhận ca bệnh đầu tiên [3]. 
 
-### Báo cáo này xây dựng mô hình toán học cho bài toán xét nghiệm gộp, đề xuất một số chiến lược xét nghiệm và đánh giá hiệu quả của các phương pháp dựa trên mô phỏng. Mục tiêu chính là phân tích số lượng xét nghiệm cần thiết trong các chiến lược khác nhau dưới những điều kiện xác suất nhiễm bệnh khác nhau.
+### Trước nguy cơ dịch lây lan rộng, việc truy vết và phát hiện sớm các ca nhiễm là cần thiết để tiến hành cách ly và kiểm soát dịch. Nhưng trong thực tế, khi cần xét nghiệm một quy mô lớn dân số, phương pháp xét nghiệm riêng lẻ từng cá nhân gây tốn kém về mặt thời gian, sinh phẩm, thiết bị và nhân lực. Do đó, khi nguồn lực y tế có hạn, việc nghiên cứu và phát triển các chiến lược xét nghiệm hiệu quả hơn là một vấn đề cấp thiết và thực tiễn.
 
-### Bài toán được phát triển dựa trên một đề mô hình hóa toán học VM²C, với việc xây dựng và triển khai mô hình, thuật toán và mô phỏng được thực hiện độc lập bởi tác giả.
+### Một trong những hướng tiếp cận tiêu biểu là “xét nghiệm gộp mẫu” (group testing), trong đó nhiều mẫu được phối hợp và xét nghiệm chung. Nếu 1 nhóm mẫu cho kết quả âm tính thì có nghĩa là các mẫu trong nhóm đều âm tính, nếu 1 nhóm mẫu dương tính thì có ít nhất 1 mẫu dương tính.
+
+### Bài nghiên cứu này tập trung tìm hiểu và phân tích các chiến lược xét nghiệm gộp, đồng thời đánh giá hiệu quả của chúng thông qua mô hình hóa và phân tích thuật toán nhằm tối ưu hóa tổng số xét nghiệm cần thực hiện.
+
 
 <br>
 
